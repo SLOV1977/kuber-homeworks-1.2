@@ -31,7 +31,7 @@
 
 ### Решение.  
 
-[`hello-world-pod.yaml`](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/task1/hello-world-pod.yaml)
+[**hello-world-pod.yaml**](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/task1/hello-world-pod.yaml)
 
 
 ![Создание Pod `hello-world` на API-сервере `Kubernetes`](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/img/001.png)
@@ -61,9 +61,9 @@
 
 ### Решение.
 
-[`netology-web-pod.yaml`](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/task2/netology-web-pod.yaml)
+[**netology-web-pod.yaml**](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/task2/netology-web-pod.yaml)
 
-[`netology-svc.yaml`](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/task2/netology-svc.yaml)
+[**netology-svc.yaml**](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/task2/netology-svc.yaml)
 
 
 ![Создание Pod `netology-web` и Service `netology-svc` на API-сервере `Kubernetes`](https://github.com/SLOV1977/kuber-homeworks-1.2/tree/main/img/004.png)
